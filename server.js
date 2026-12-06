@@ -1,7 +1,7 @@
 import express from 'express';
 import path from 'path';
 import { fileURLToPath } from 'url'
-//import * as router from './scripts/artist-router.mjs';
+import * as router from './scripts/artist-router.mjs';
 
 // create an express app
 const app = express();
@@ -40,10 +40,6 @@ app.get('/', (req, res) => {
   `)
 })
 
-// handle requests for static resources
-app.use('/static', express.static(path.join(__dirname,'public')));
-
-
 // Health check
 // Credit: https://github.com/vercel/examples/blob/main/solutions/express/src/index.ts
 app.get('/healthz', (req, res) => {
@@ -51,9 +47,9 @@ app.get('/healthz', (req, res) => {
 })
 
 // define the route handling
-/* router.handleAllArtists(app);
+router.handleAllArtists(app);
 router.handleSingleId(app);
 router.handleNationalitySearch(app);
-router.handleLastnameSearch(app); */
+router.handleLastnameSearch(app);
 
 export default app
