@@ -1,7 +1,7 @@
 import express from 'express';
 import path from 'path';
 import { fileURLToPath } from 'url'
-import * as router from './scripts/artist-router.mjs';
+//import * as router from './scripts/artist-router.mjs';
 
 // create an express app
 const app = express();
