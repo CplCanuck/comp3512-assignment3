@@ -12,7 +12,7 @@ const __dirname = path.dirname(__filename)
 
 // Use express to listen to port
 const port = process.env.PORT || 8080;
-const test = process.env.CONFIGTEST || 404;
+const test = process.env.CONFIGTEST || "False";
 app.listen(port, () => {
     console.log("Server running at port: " + port);
 });
@@ -30,7 +30,7 @@ app.get('/', (req, res) => {
       </head>
       <body>
         <h1>Assignment 3: APIs</h1>
-        <p>Config: ${test}</p>
+        <p>Config Load: ${test}</p>
         <p>Routes:</p>
         <ul>
             <li>/</li>
