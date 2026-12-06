@@ -17,8 +17,9 @@ don’t need to use async within them! */
 try {
     const jsonData = await readFile(jsonPath, encoding);
     artists = JSON.parse(jsonData);
-} catch {
+} catch (error){
     console.log('error reading json file');
+    console.error(error);
 }
 
 // here we indicate which identifier will be public
