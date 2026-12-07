@@ -11,7 +11,7 @@ const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
 
 // Use express to listen to port
-const port = process.env.PORT || 8080;
+let port = process.env.PORT || 8080;
 const test = process.env.CONFIGTEST || "False";
 app.listen(port, () => {
     console.log("Server running at port: " + port);
