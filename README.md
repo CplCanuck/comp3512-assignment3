@@ -1,8 +1,10 @@
 # COMP 3512, Assignment 3: APIs
 
 ## Overview
-Lorem Ipsum<br>
-[Hosted here](https://comp3512-assignment3.vercel.app/).
+This project is a Web API for querying data about paintings, artists, and galleries.<br>
+The data is returned in JSON.<br>
+<br>
+The API has been hosted [here](https://comp3512-assignment3.vercel.app/).
 
 ## Built with
 - **Node.js** - JavaScript Runtime
@@ -24,8 +26,26 @@ Lorem Ipsum<br>
 /api/galleries                      | Returns JSON for all galleries |
 /api/galleries/country              | Returns JSON for all galleries from the specified country. Case insensitive. |
 
-## Example Tests
-- [/api/Lorem-Ipsum](google.com)
-- [/api/Lorem-Ipsum](google.com)
-- [/api/Lorem-Ipsum](google.com)
-- [/api/Lorem-Ipsum](google.com)
+## Routing Tests
+- [/api/paintings](https://comp3512-assignment3.vercel.app/api/paintings)
+- [/api/painting/433](https://comp3512-assignment3.vercel.app/api/painting/433)
+- [/api/painting/sdfds](https://comp3512-assignment3.vercel.app/api/painting/sdfds)
+- [/api/painting/43374534856](https://comp3512-assignment3.vercel.app/api/painting/43374534856)
+- [/api/painting/gallery/7](https://comp3512-assignment3.vercel.app/api/painting/gallery/7)
+- [/api/painting/gallery/43374534856](https://comp3512-assignment3.vercel.app/api/painting/gallery/43374534856)
+- [/api/painting/artist/106](https://comp3512-assignment3.vercel.app/api/painting/artist/106)
+- [/api/painting/artist/43374534856](https://comp3512-assignment3.vercel.app/api/painting/artist/43374534856)
+- [/api/painting/year/1850/1900](https://comp3512-assignment3.vercel.app/api/painting/year/1850/1900)
+- [/api/painting/year/1900/1850](https://comp3512-assignment3.vercel.app/api/painting/year/1900/1850)
+- [/api/painting/year/2200/2400](https://comp3512-assignment3.vercel.app/api/painting/year/2200/2400)
+- [/api/painting/title/self](https://comp3512-assignment3.vercel.app/api/painting/title/self)
+- [/api/painting/title/dfjkghdfkgh](https://comp3512-assignment3.vercel.app/api/painting/title/dfjkghdfkgh)
+- [/api/artists](https://comp3512-assignment3.vercel.app/api/artists)
+- [/api/artists/Netherlands](https://comp3512-assignment3.vercel.app/api/artists/Netherlands)
+- [/api/artists/sdfjjsdf](https://comp3512-assignment3.vercel.app/api/artists/sdfjjsdf)
+- [/api/artists/year/France/1800/1900](https://comp3512-assignment3.vercel.app/api/artists/year/France/1800/1900)
+- [/api/artists/year/dsfdskj/1800/1900](https://comp3512-assignment3.vercel.app/api/artists/year/dsfdskj/1800/1900)
+- [/api/artists/year/France/1900/1700](https://comp3512-assignment3.vercel.app/api/artists/year/France/1900/1700)
+- [/api/galleries](https://comp3512-assignment3.vercel.app/api/galleries)
+- [/api/galleries/france](https://comp3512-assignment3.vercel.app/api/galleries/france)
+- [/api/galleries/kcvhvxchbkcj](https://comp3512-assignment3.vercel.app/api/galleries/kcvhvxchbkcj)
