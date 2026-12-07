@@ -40,12 +40,6 @@ app.get('/', (req, res) => {
   `)
 })
 
-// Health check
-// Credit: https://github.com/vercel/examples/blob/main/solutions/express/src/index.ts
-app.get('/healthz', (req, res) => {
-  res.status(200).json({ status: 'ok', timestamp: new Date().toISOString() })
-})
-
 // define the route handling
 router.handleAllArtists(app);
 router.handleSingleId(app);
