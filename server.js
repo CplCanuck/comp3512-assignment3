@@ -1,7 +1,9 @@
 import express from 'express';
 import path from 'path';
 import { fileURLToPath } from 'url'
-import * as router from './scripts/artist-router.mjs';
+import * as paintingRouter from './scripts/painting-router.mjs';
+import * as artistRouter from './scripts/artist-router.mjs';
+import * as galleryRouter from './scripts/gallery-router.mjs';
 
 // create an express app
 const app = express();
@@ -40,10 +42,18 @@ app.get('/', (req, res) => {
   `)
 })
 
-// define the route handling
-router.handleAllArtists(app);
-router.handleSingleId(app);
-router.handleNationalitySearch(app);
-router.handleLastnameSearch(app);
 
+// Hook up Route Handlers
+paintingRouter.handleAllPaintings(app);
+
+artistRouter.handleAllArtists(app);
+artistRouter.handleSingleId(app);
+artistRouter.handleNationalitySearch(app);
+artistRouter.handleLastnameSearch(app);
+
+galleryRouter.handleAllGalleries(app);
+
+
+
+// Export
 export default app

@@ -2,9 +2,9 @@
 import {readFile} from 'fs/promises';
 
 // These variables are local to the module
-const filename_artists = process.env.ARTISTS-DATAFILE;
-const filename_paintings = process.env.PAINTINGS-DATAFILE;
-const filename_galleries = process.env.GALLERIES-DATAFILE;
+const filename_artists = process.env.ARTISTS_DATAFILE;
+const filename_paintings = process.env.PAINTINGS_DATAFILE;
+const filename_galleries = process.env.GALLERIES_DATAFILE;
 
 // ES6 modules don't have access to __dirname global
 const encoding = 'utf8';
