@@ -11,10 +11,22 @@ const handleAllGalleries = (app) => {
     app.get('/api/galleries', (req,resp) => { resp.json(galleries) } );
 };
 
-// return just the requested artist
+// return just the requested gallery
 const handleGalleriesByCountry = (app) => {
     app.get('/api/galleries/:country', (req,resp) => {
+        const country = req.params.country.toLowerCase();
 
+        // search the array of objects for a match
+        const matches = galleries.filter( (gallery) => {
+            return gallery.GalleryCountry.toLowerCase() === country;
+        });
+
+        // return the matching galleries
+        if (matches.length > 0) {
+            resp.json(matches);
+        } else {
+            resp.json(jsonMessage(`No gallery matches found from country "${country}"`));
+        }
     });
 };
 

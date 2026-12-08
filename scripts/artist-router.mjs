@@ -62,7 +62,7 @@ const handleArtistsByYearRangeByCountry = (app) => {
         matches = filterByCountry(matches, country);
 
         // return any matching artists
-        if(matches.length !== 0){
+        if(matches.length > 0){
             return resp.json(matches);
         } else {
             return resp.json(jsonMessage(`No artists in range ${min}-${max} found from country "${country}"`));
