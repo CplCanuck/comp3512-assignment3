@@ -52,7 +52,8 @@ const handleArtistsByYearRangeByCountry = (app) => {
             return the artist if they were alive at all
             between the given years. */
         let matches = artists.filter( (artist) => {
-            return artist.YearOfBirth <= max && (artist.YearOfDeath == null || artist.YearOfDeath >= min);
+            return (artist.YearOfDeath == null || artist.YearOfDeath >= min) && 
+                    (artist.YearOfBirth != null && artist.YearOfBirth <= max);
         });
         
         if(matches.length === 0) return resp.json(jsonMessage(`Couldn't find any artists between min "${min}" and max "${max}"`));
