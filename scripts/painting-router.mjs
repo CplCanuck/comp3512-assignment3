@@ -35,7 +35,21 @@ const handlePaintingById = (app) => {
 // return a painting by gallery id
 const handlePaintingsGalleryById = (app) => {
     app.get('/api/painting/gallery/:id', (req,resp) => {
+        const id = Number(req.params.id);
 
+        // Make sure the id passed was a number
+        if(!id && id !== 0) return resp.json(jsonMessage(`Couldn't parse a number out of id "${req.params.id}"`));
+
+        // Find painting by id
+        const matches = paintings.filter( (painting)=>{
+            return painting.gallery.galleryID == id;
+        });
+
+        if(matches.length > 0){
+            return resp.json(matches);
+        } else {
+            return resp.json(jsonMessage(`No paintings with gallery id "${id}"`));
+        }
     });
 };
 
