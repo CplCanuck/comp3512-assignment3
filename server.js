@@ -36,6 +36,17 @@ app.get('/', (req, res) => {
         <p>Routes:</p>
         <ul>
             <li>/</li>
+            <li>/api/paintings</li>
+            <li>/api/paintings/:id</li>
+            <li>/api/paintings/gallery/:id</li>
+            <li>/api/paintings/artist/:id</li>
+            <li>/api/paintings/year/:min/:max</li>
+            <li>/api/paintings/title/:text</li>
+            <li>/api/artists</li>
+            <li>/api/artists/:country</li>
+            <li>/api/artists/:min/:max/:country</li>
+            <li>/api/galleries</li>
+            <li>/api/galleries/:country</li>
         </ul>
       </body>
     </html>
