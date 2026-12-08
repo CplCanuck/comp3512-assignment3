@@ -1,6 +1,6 @@
 import express from 'express';
 import path from 'path';
-import { fileURLToPath } from 'url'
+import { fileURLToPath } from 'url';
 import * as paintingRouter from './scripts/painting-router.mjs';
 import * as artistRouter from './scripts/artist-router.mjs';
 import * as galleryRouter from './scripts/gallery-router.mjs';
@@ -9,8 +9,8 @@ import * as galleryRouter from './scripts/gallery-router.mjs';
 const app = express();
 
 // Credit: https://github.com/vercel/examples/blob/main/solutions/express/src/index.ts
-const __filename = fileURLToPath(import.meta.url)
-const __dirname = path.dirname(__filename)
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
 // Use express to listen to port
 let port = process.env.PORT || 8080;
@@ -51,19 +51,23 @@ app.get('/', (req, res) => {
       </body>
     </html>
   `)
-})
+});
 
 
 // Hook up Route Handlers
 paintingRouter.handleAllPaintings(app);
+paintingRouter.handlePaintingById(app);
+paintingRouter.handlePaintingGalleryById(app);
+paintingRouter.handlePaintingArtistById(app);
+paintingRouter.handlePaintingByYearRange(app);
+paintingRouter.handlePaintingByTitle(app);
 
 artistRouter.handleAllArtists(app);
-artistRouter.handleSingleId(app);
-artistRouter.handleNationalitySearch(app);
-artistRouter.handleLastnameSearch(app);
+artistRouter.handleArtistByCountry(app);
+artistRouter.handleArtistByYearRangeByCountry(app);
 
 galleryRouter.handleAllGalleries(app);
-
+galleryRouter.handleGalleryByCountry(app);
 
 
 // Export

@@ -12,8 +12,8 @@ const handleAllArtists = (app) => {
 };
 
 // return just the requested artist
-const handleSingleId = (app) => {
-    app.get('/api/artists/:id', (req,resp) => {
+const handleArtistByCountry = (app) => {
+    app.get('/api/artists/:country', (req,resp) => {
         // cast id to a Number
         const idToFind = Number(req.params.id);
 
@@ -36,47 +36,18 @@ const handleSingleId = (app) => {
     });
 };
 
-// return all the artists with the specified nationality
-const handleNationalitySearch = (app) => {
-    app.get('/api/artists/nationality/:value', (req,resp) => {
-        // change user supplied value to lower case
-        const value = req.params.value.toLowerCase();
+// return just the requested artist
+const handleArtistByYearRangeByCountry = (app) => {
+    app.get('/api/artists/:min/:max/:country', (req,resp) => {
 
-        // search the array of objects for a match
-        const matches = artists.filter( (artist) =>
-        artist.Nationality.toLowerCase() === value );
-
-        // return the matching artists
-        if (matches.length > 0) {
-            resp.json(matches);
-        } else {
-            resp.json(jsonMessage(`No nationality matches found for ${value}`));
-        }
     });
 };
 
-// return all the artists whose Lastname starts with the specified LastName value
-const handleLastnameSearch = (app) => {
-    app.get('/api/artists/name/:substring', (req,resp) => {
-        // change user supplied substring to lower case
-        const substring = req.params.substring.toLowerCase();
 
-        // search the array of objects for a match
-        const matches = artists.filter( (artist) =>
-        artist.LastName.toLowerCase().startsWith(substring) );
 
-        // return the matching artists
-        if (matches.length > 0) {
-            resp.json(matches);
-        } else {
-            resp.json(jsonMessage(`No symbol matches found for ${substring}`));
-        }
-    });
-};
-
+// Exports
 export {
     handleAllArtists,
-    handleSingleId,
-    handleNationalitySearch,
-    handleLastnameSearch
+    handleArtistByCountry,
+    handleArtistByYearRangeByCountry,
 };

@@ -11,6 +11,17 @@ const handleAllGalleries = (app) => {
     app.get('/api/galleries', (req,resp) => { resp.json(galleries) } );
 };
 
+// return just the requested artist
+const handleGalleryByCountry = (app) => {
+    app.get('/api/galleries/:country', (req,resp) => {
+
+    });
+};
+
+
+
+// Exports
 export {
     handleAllGalleries,
+    handleGalleryByCountry,
 };
