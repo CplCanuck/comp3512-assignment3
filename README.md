@@ -26,7 +26,7 @@ The API has been hosted [here](https://comp3512-assignment3.vercel.app/).
 /api/galleries                          | Returns JSON for all galleries
 /api/galleries/:country                 | Returns JSON for all galleries from the specified country. Case insensitive.
 
-## Routing Tests
+## Required Routing Tests
 - [/api/paintings](https://comp3512-assignment3.vercel.app/api/paintings)
 - [/api/painting/433](https://comp3512-assignment3.vercel.app/api/painting/433)
 - [/api/painting/sdfds](https://comp3512-assignment3.vercel.app/api/painting/sdfds)
@@ -49,3 +49,9 @@ The API has been hosted [here](https://comp3512-assignment3.vercel.app/).
 - [/api/galleries](https://comp3512-assignment3.vercel.app/api/galleries)
 - [/api/galleries/france](https://comp3512-assignment3.vercel.app/api/galleries/france)
 - [/api/galleries/kcvhvxchbkcj](https://comp3512-assignment3.vercel.app/api/galleries/kcvhvxchbkcj)
+
+## Additional Routing Tests
+(Added due to perceived typo in project requirements)
+- [/api/artists/year/1800/1900/France](https://comp3512-assignment3.vercel.app/api/artists/year/1800/1900/France)
+- [/api/artists/year/1800/1900/dsfdskj](https://comp3512-assignment3.vercel.app/api/artists/year/1800/1900/dsfdskj)
+- [/api/artists/year/1900/1700/France](https://comp3512-assignment3.vercel.app/api/artists/year/1900/1700/France)

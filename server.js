@@ -44,7 +44,7 @@ app.get('/', (req, res) => {
             <li>/api/paintings/title/:text</li>
             <li>/api/artists</li>
             <li>/api/artists/:country</li>
-            <li>/api/artists/:min/:max/:country</li>
+            <li>/api/artists/year/:min/:max/:country</li>
             <li>/api/galleries</li>
             <li>/api/galleries/:country</li>
         </ul>
