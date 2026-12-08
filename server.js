@@ -76,7 +76,7 @@ app.get('/', (req, res) => {
         </ul>
 
         <h3>Additional Routing Tests</h3>
-        <p id="note1">*(Added due to perceived typo in project test requirements)</p>
+        <p id="note1">[Note 1] - (Added due to perceived typo in project test requirements)</p>
         <ul>
           <li><a href="https://comp3512-assignment3.vercel.app/api/artists/year/1800/1900/France">/api/artists/year/1800/1900/France</a></li>
           <li><a href="https://comp3512-assignment3.vercel.app/api/artists/year/1800/1900/dsfdskj">/api/artists/year/1800/1900/dsfdskj</a></li>

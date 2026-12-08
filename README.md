@@ -43,15 +43,15 @@ The API has been hosted [here](https://comp3512-assignment3.vercel.app/).
 - [/api/artists](https://comp3512-assignment3.vercel.app/api/artists)
 - [/api/artists/Netherlands](https://comp3512-assignment3.vercel.app/api/artists/Netherlands)
 - [/api/artists/sdfjjsdf](https://comp3512-assignment3.vercel.app/api/artists/sdfjjsdf)
-- [/api/artists/year/France/1800/1900](https://comp3512-assignment3.vercel.app/api/artists/year/France/1800/1900)
-- [/api/artists/year/dsfdskj/1800/1900](https://comp3512-assignment3.vercel.app/api/artists/year/dsfdskj/1800/1900)
-- [/api/artists/year/France/1900/1700](https://comp3512-assignment3.vercel.app/api/artists/year/France/1900/1700)
+- [/api/artists/year/France/1800/1900](https://comp3512-assignment3.vercel.app/api/artists/year/France/1800/1900) - [1]
+- [/api/artists/year/dsfdskj/1800/1900](https://comp3512-assignment3.vercel.app/api/artists/year/dsfdskj/1800/1900) - [1]
+- [/api/artists/year/France/1900/1700](https://comp3512-assignment3.vercel.app/api/artists/year/France/1900/1700) - [1]
 - [/api/galleries](https://comp3512-assignment3.vercel.app/api/galleries)
 - [/api/galleries/france](https://comp3512-assignment3.vercel.app/api/galleries/france)
 - [/api/galleries/kcvhvxchbkcj](https://comp3512-assignment3.vercel.app/api/galleries/kcvhvxchbkcj)
 
 ## Additional Routing Tests
-(Added due to perceived typo in project requirements)
+[Note 1] - (Added due to perceived typo in project requirements)
 - [/api/artists/year/1800/1900/France](https://comp3512-assignment3.vercel.app/api/artists/year/1800/1900/France)
 - [/api/artists/year/1800/1900/dsfdskj](https://comp3512-assignment3.vercel.app/api/artists/year/1800/1900/dsfdskj)
 - [/api/artists/year/1900/1700/France](https://comp3512-assignment3.vercel.app/api/artists/year/1900/1700/France)
