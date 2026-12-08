@@ -11,8 +11,8 @@ const handleAllArtists = (app) => {
     app.get('/api/artists', (req,resp) => { resp.json(artists) } );
 };
 
-// return just the requested artist
-const handleArtistByCountry = (app) => {
+// return just the requested artists by country
+const handleArtistsByCountry = (app) => {
     app.get('/api/artists/:country', (req,resp) => {
         // cast id to a Number
         const idToFind = Number(req.params.id);
@@ -36,8 +36,8 @@ const handleArtistByCountry = (app) => {
     });
 };
 
-// return just the requested artist
-const handleArtistByYearRangeByCountry = (app) => {
+// return just the requested artists by country in year range
+const handleArtistsByYearRangeByCountry = (app) => {
     app.get('/api/artists/:min/:max/:country', (req,resp) => {
 
     });
@@ -48,6 +48,6 @@ const handleArtistByYearRangeByCountry = (app) => {
 // Exports
 export {
     handleAllArtists,
-    handleArtistByCountry,
-    handleArtistByYearRangeByCountry,
+    handleArtistsByCountry,
+    handleArtistsByYearRangeByCountry,
 };

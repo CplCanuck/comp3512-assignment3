@@ -19,28 +19,28 @@ const handlePaintingById = (app) => {
 };
 
 // return a painting by gallery id
-const handlePaintingGalleryById = (app) => {
+const handlePaintingsGalleryById = (app) => {
     app.get('/api/painting/gallery/:id', (req,resp) => {
 
     });
 };
 
-// return a painting by artist id
-const handlePaintingArtistById = (app) => {
+// return a paintings by artist id
+const handlePaintingsArtistById = (app) => {
     app.get('/api/painting/artist/:id', (req,resp) => {
 
     });
 };
 
-// return a painting by year range
-const handlePaintingByYearRange = (app) => {
+// return a paintings by year range
+const handlePaintingsByYearRange = (app) => {
     app.get('/api/painting/year/:min/:max', (req,resp) => {
 
     });
 };
 
-// return a painting by title
-const handlePaintingByTitle = (app) => {
+// return a paintings by title
+const handlePaintingsByTitle = (app) => {
     app.get('/api/painting/title/:text', (req,resp) => {
 
     });
@@ -52,8 +52,8 @@ const handlePaintingByTitle = (app) => {
 export {
     handleAllPaintings,
     handlePaintingById,
-    handlePaintingGalleryById,
-    handlePaintingArtistById,
-    handlePaintingByYearRange,
-    handlePaintingByTitle,
+    handlePaintingsGalleryById,
+    handlePaintingsArtistById,
+    handlePaintingsByYearRange,
+    handlePaintingsByTitle,
 };

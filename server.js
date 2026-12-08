@@ -57,17 +57,17 @@ app.get('/', (req, res) => {
 // Hook up Route Handlers
 paintingRouter.handleAllPaintings(app);
 paintingRouter.handlePaintingById(app);
-paintingRouter.handlePaintingGalleryById(app);
-paintingRouter.handlePaintingArtistById(app);
-paintingRouter.handlePaintingByYearRange(app);
-paintingRouter.handlePaintingByTitle(app);
+paintingRouter.handlePaintingsGalleryById(app);
+paintingRouter.handlePaintingsArtistById(app);
+paintingRouter.handlePaintingsByYearRange(app);
+paintingRouter.handlePaintingsByTitle(app);
 
 artistRouter.handleAllArtists(app);
-artistRouter.handleArtistByCountry(app);
-artistRouter.handleArtistByYearRangeByCountry(app);
+artistRouter.handleArtistsByCountry(app);
+artistRouter.handleArtistsByYearRangeByCountry(app);
 
 galleryRouter.handleAllGalleries(app);
-galleryRouter.handleGalleryByCountry(app);
+galleryRouter.handleGalleriesByCountry(app);
 
 
 // Export
