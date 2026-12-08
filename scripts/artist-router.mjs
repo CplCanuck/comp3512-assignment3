@@ -41,7 +41,6 @@ const handleArtistsByYearRangeByCountry = (app) => {
 
 
         // Make sure the min is smaller than the max
-        /* If min is larger than max, swap the values */
         if(min > max) return resp.json(jsonMessage(`Provided min "${min}" is larger than provided max "${max}"`));
 
 
