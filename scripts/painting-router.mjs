@@ -105,7 +105,20 @@ const handlePaintingsByYearRange = (app) => {
 // return a paintings by title
 const handlePaintingsByTitle = (app) => {
     app.get('/api/painting/title/:text', (req,resp) => {
+        // change user supplied substring to lower case
+        const text = req.params.text.toLowerCase();
 
+        // search the painting titles for substring
+        const matches = paintings.filter( (painting) => {
+            return painting.title.toLowerCase().includes(text);
+        });
+
+        // return the matching artists
+        if (matches.length > 0) {
+            resp.json(matches);
+        } else {
+            resp.json(jsonMessage(`No painting title matches found for substring "${text}"`));
+        }
     });
 };
 
