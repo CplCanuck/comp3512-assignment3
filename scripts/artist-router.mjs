@@ -14,24 +14,18 @@ const handleAllArtists = (app) => {
 // return just the requested artists by country
 const handleArtistsByCountry = (app) => {
     app.get('/api/artists/:country', (req,resp) => {
-        // cast id to a Number
-        const idToFind = Number(req.params.id);
-
-        // make sure id is a number
-        if(!idToFind && idToFind !== 0){
-            resp.json(jsonMessage(`Type Error: Id "${idToFind}" - Ids must be a number`));
-            return;
-        }
+        // change user supplied country to lower case
+        const country = req.params.country.toLowerCase();
 
         // search the array of objects for a match
-        const matches =
-        artists.filter(obj => idToFind == obj.ArtistID);
+        const matches = artists.filter( (artist) =>
+        artist.Nationality.toLowerCase() === country );
 
-        // return the matching artist
+        // return the matching artists
         if (matches.length > 0) {
             resp.json(matches);
         } else {
-            resp.json(jsonMessage(`Id ${idToFind} not found`));
+            resp.json(jsonMessage(`No artist matches found from country "${country}"`));
         }
     });
 };
