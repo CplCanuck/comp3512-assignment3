@@ -14,7 +14,21 @@ const handleAllPaintings = (app) => {
 // return a painting by id
 const handlePaintingById = (app) => {
     app.get('/api/painting/:id', (req,resp) => {
+        const id = Number(req.params.id);
 
+        // Make sure the id passed was a number
+        if(!id && id !== 0) return resp.json(jsonMessage(`Couldn't parse a number out of id "${req.params.id}"`));
+
+        // Find painting by id
+        const match = paintings.find( (painting)=>{
+            return painting.paintingID == id;
+        });
+
+        if(match){
+            return resp.json(match);
+        } else {
+            return resp.json(jsonMessage(`No painting with id "${id}"`));
+        }
     });
 };
 
